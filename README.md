@@ -50,12 +50,11 @@ It is a first look at how a shell runs commands: it creates processes, connects 
 
 ## Instructions
 
-pipex links against my [libft](https://github.com/alcacere/libft), which must sit in `./libft`:
+pipex links against [libft](https://github.com/alcacere/libft), included as a git submodule:
 
 ```bash
-git clone https://github.com/alcacere/pipex.git
+git clone --recurse-submodules https://github.com/alcacere/pipex.git
 cd pipex
-git clone https://github.com/alcacere/libft.git libft
 make          # builds ./pipex
 make bonus    # builds ./pipex_bonus
 ```
